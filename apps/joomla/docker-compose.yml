@@ -1,6 +1,6 @@
 services:
   joomla:
-    image: 'joomla:6.2.0-php8.3-apache'
+    image: 'joomla:6.2.2-php8.3-apache'
     volumes:
       - '${APP_DATA_DIR}/data/html:/var/www/html'
       - '${APP_DATA_DIR}/data/php.ini:/usr/local/etc/php/conf.d/php.ini'
@@ -23,7 +23,7 @@ services:
       internal_port: 80
       is_main: true
   db-joomla:
-    image: 'mariadb:12.3.3'
+    image: 'mariadb:12.3.4'
     volumes:
       - '${APP_DATA_DIR}/data/db:/var/lib/mysql'
     environment:
