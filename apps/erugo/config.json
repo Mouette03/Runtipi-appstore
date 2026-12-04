@@ -6,8 +6,8 @@
   "dynamic_config": true,
   "id": "erugo",
   "description": "Erugo is a totally free, powerful, self-hosted file-sharing platform.",
-  "tipi_version": 11,
-  "version": "0.3.2",
+  "tipi_version": 12,
+  "version": "0.4.0",
   "categories": ["data"],
   "short_desc": "Self-hosted application",
   "author": "DeanWard",
@@ -16,6 +16,6 @@
   "form_fields": [],
   "supported_architectures": ["amd64", "arm64"],
   "created_at": 1759522920000,
-  "updated_at": 1796094862954,
+  "updated_at": 1796353846094,
   "min_tipi_version": "4.5.0"
 }
