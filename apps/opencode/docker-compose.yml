@@ -1,6 +1,6 @@
 services:
   opencode:
-    image: 'ghcr.io/anomalyco/opencode:2.4.5'
+    image: 'ghcr.io/anomalyco/opencode:2.4.6'
     command:
       - 'serve'
       - '--hostname'
