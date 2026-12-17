@@ -1,6 +1,6 @@
 services:
   forgejo:
-    image: 'codeberg.org/forgejo/forgejo:15.0.13'
+    image: 'codeberg.org/forgejo/forgejo:15.0.14'
     ports:
       - '222:22/tcp'
     volumes:

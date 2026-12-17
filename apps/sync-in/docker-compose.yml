@@ -1,6 +1,6 @@
 services:
   syncin:
-    image: 'syncin/server:2.7.0'
+    image: 'syncin/server:2.7.1'
     volumes:
       - '${APP_DATA_DIR}/data/sync-in:/app/data'
     environment:
