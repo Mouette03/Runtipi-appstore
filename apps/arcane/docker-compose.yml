@@ -1,16 +1,15 @@
 services:
   arcane:
-    image: 'ghcr.io/getarcaneapp/arcane:v2.17.3'
+    image: 'ghcr.io/getarcaneapp/manager:v3.6.0'
     volumes:
       - '${APP_DATA_DIR}/data:/app/data'
     environment:
       - 'PUID=1000'
       - 'PGID=1000'
-      - 'ENCRYPTION_KEY=${ENCRYPTION_KEY}'
-      - 'JWT_SECRET=${JWT_SECRET}'
+      - 'ARCANE_ENCRYPTION_KEY=${ENCRYPTION_KEY}'
       - 'DOCKER_HOST=tcp://docker-socket-proxy:2375'
-      - 'APP_URL=${APP_PROTOCOL}://${APP_DOMAIN}'
-      - 'ANALYTICS_DISABLED=true'
+      - 'ARCANE_APP_URL=${APP_PROTOCOL}://${APP_DOMAIN}'
+      - 'ARCANE_ANALYTICS_ENABLED=false'
     depends_on:
       - 'docker-socket-proxy'
     healthcheck:
@@ -22,6 +21,7 @@ services:
     x-runtipi:
       internal_port: 3552
       is_main: true
+
   docker-socket-proxy:
     image: 'tecnativa/docker-socket-proxy:latest'
     volumes:
@@ -54,5 +54,6 @@ services:
       - 'no-new-privileges:true'
     x-runtipi:
       internal_port: 2375
+
 x-runtipi:
   schema_version: 2
