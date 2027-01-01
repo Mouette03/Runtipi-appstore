@@ -201,7 +201,7 @@
   "portainer": {
     "images": {
       "portainer": {
-        "lock": "patch"
+        "lock": "minor"
       }
     }
   },
