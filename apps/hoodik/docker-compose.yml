@@ -1,6 +1,6 @@
 services:
   hoodik:
-    image: hudik/hoodik:v2.6.5
+    image: hudik/hoodik:v2.6.6
     container_name: hoodik
     restart: unless-stopped
     environment:
